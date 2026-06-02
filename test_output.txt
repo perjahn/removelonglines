@@ -1,0 +1,8 @@
+This is a normal line
+WARNING: Be careful here
+This is another short line
+INFO: This is informational
+DEBUG: Some debugging data
+WARNING: This short one stays
+ERROR: Short
+This is a final normal line

@@ -1,0 +1,10 @@
+This is a normal line
+ERROR: Something went wrong with this system
+WARNING: Be careful here
+This is another short line
+ERROR: A very very very very very very long error message that exceeds the threshold
+INFO: This is informational
+DEBUG: Some debugging data
+WARNING: This short one stays
+ERROR: Short
+This is a final normal line
